@@ -1,0 +1,85 @@
+.book-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  background: white;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.book-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.book-info h3 {
+  margin: 0 0 8px 0;
+  color: #333;
+  font-size: 1.2rem;
+}
+
+.author {
+  color: #666;
+  font-style: italic;
+  margin: 4px 0;
+}
+
+.year, .genre {
+  color: #888;
+  font-size: 0.9rem;
+  margin: 4px 0;
+}
+
+.rating {
+  color: #f39c12;
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+.availability {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+.availability.available {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.availability.unavailable {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.action-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s;
+  width: 100%;
+}
+
+.action-btn.borrow {
+  background-color: #3498db;
+  color: white;
+}
+
+.action-btn.borrow:hover {
+  background-color: #2980b9;
+}
+
+.action-btn.return {
+  background-color: #2ecc71;
+  color: white;
+}
+
+.action-btn.return:hover {
+  background-color: #27ae60;
+}

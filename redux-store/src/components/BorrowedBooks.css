@@ -1,0 +1,45 @@
+.borrowed-books {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+.borrowed-books h2 {
+  margin: 0 0 16px 0;
+  color: #333;
+  font-size: 1.5rem;
+}
+
+.borrowed-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.borrowed-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.borrowed-item:last-child {
+  border-bottom: none;
+}
+
+.book-title {
+  font-weight: 600;
+  color: #333;
+}
+
+.book-author {
+  color: #666;
+  font-style: italic;
+}
+
+.no-books {
+  color: #999;
+  text-align: center;
+  padding: 20px;
+}
